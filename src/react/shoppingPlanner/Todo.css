@@ -1,0 +1,922 @@
+/* ========================= */
+/* WISHLIST HEADING */
+/* ========================= */
+
+.section-shoppingPlanner  .section-common--heading{
+
+font-size:3.4rem;
+font-weight:700;
+
+margin-top:2rem;
+margin-bottom:4rem;
+
+text-align:center;
+
+position:relative;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+gap:2rem;
+
+color:var(--textColor);
+
+}
+
+/* left line */
+
+.section-shoppingPlanner .section-common--heading::before{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:var(--main-color);
+
+border-radius:4px;
+
+max-width:160px;
+
+}
+
+/* right line */
+
+.section-shoppingPlanner  .section-common--heading::after{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:var(--main-color);
+
+border-radius:4px;
+
+max-width:160px;
+
+}
+
+
+/* ========================= */
+/* WISHLIST MAIN CONTAINER */
+/* ========================= */
+
+.todo_container{
+
+max-width:900px;
+
+margin:0 auto;
+
+background:var(--backgroundSecondary);
+
+border-radius:10px;
+
+padding:3.5rem;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+}
+
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.form{
+
+margin-bottom:3rem;
+
+}
+
+form{
+
+display:flex;
+
+gap:1rem;
+
+justify-content:center;
+
+}
+
+.todo_input{
+
+flex:1;
+
+padding:1.2rem 1.6rem;
+
+font-size:1.6rem;
+
+border:1px solid var(--borderColor);
+
+border-radius:6px;
+
+outline:none;
+
+background:#fff;
+
+transition:all .2s ease;
+
+}
+
+.todo_input:focus{
+
+border-color:var(--main-color);
+
+box-shadow:0 0 0 3px rgba(83,91,242,.15);
+
+}
+
+
+/* ADD BUTTON */
+
+.todo_btn{
+
+padding:1.2rem 2.2rem;
+
+background:var(--main-color);
+
+color:#fff;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+font-size:1.5rem;
+
+font-weight:600;
+
+transition:all .2s ease;
+
+}
+
+.todo_btn:hover{
+
+background:#4048d8;
+
+}
+
+
+/* ========================= */
+/* LIST */
+/* ========================= */
+
+.todo_list{
+
+list-style:none;
+
+padding:0;
+
+margin:0;
+
+display:flex;
+
+flex-direction:column;
+
+gap:1.4rem;
+
+}
+
+
+/* ========================= */
+/* ITEM */
+/* ========================= */
+
+.todo_item{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:1.6rem 2rem;
+
+border:1px solid var(--borderColor);
+
+border-radius:8px;
+
+background:#ffffff;
+
+transition:all .2s ease;
+
+}
+
+.todo_item:hover{
+
+box-shadow:0 6px 16px rgba(0,0,0,0.08);
+
+}
+
+
+/* TEXT */
+
+.todo_item span{
+
+font-size:1.6rem;
+
+color:var(--textColor);
+
+flex:1;
+
+}
+
+
+/* completed */
+
+.checkList{
+
+text-decoration:line-through;
+
+color:#9ca3af;
+
+}
+
+.notCheckList{
+
+text-decoration:none;
+
+}
+
+
+/* ========================= */
+/* BUTTON GROUP */
+/* ========================= */
+
+.todo_item button{
+
+border:none;
+
+cursor:pointer;
+
+font-size:1.8rem;
+
+width:38px;
+
+height:38px;
+
+border-radius:6px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+transition:all .2s ease;
+
+margin-left:.6rem;
+
+}
+
+
+/* check */
+
+.check_btn{
+
+background:#22c55e;
+
+color:#fff;
+
+}
+
+.check_btn:hover{
+
+background:#16a34a;
+
+}
+
+
+/* edit */
+
+.edit_btn{
+
+background:var(--main-color);
+
+color:#fff;
+
+}
+
+.edit_btn:hover{
+
+background:#4048d8;
+
+}
+
+
+/* delete */
+
+.delete_btn{
+
+background:#ef4444;
+
+color:#fff;
+
+}
+
+.delete_btn:hover{
+
+background:#dc2626;
+
+}
+
+
+/* ========================= */
+/* CLEAR BUTTON */
+/* ========================= */
+
+.clear_btn{
+
+margin-top:3rem;
+
+padding:1rem 2rem;
+
+background:#ef4444;
+
+color:#fff;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+font-size:1.5rem;
+
+font-weight:600;
+
+transition:all .2s ease;
+
+}
+
+.clear_btn:hover{
+
+background:#dc2626;
+
+}
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+.todo_container{
+
+padding:2.2rem;
+
+}
+
+form{
+
+flex-direction:column;
+
+}
+
+.todo_btn{
+
+width:100%;
+
+}
+
+.todo_item{
+
+flex-wrap:wrap;
+
+gap:1rem;
+
+}
+
+}
+
+.date_time{
+
+font-size:2.2rem;
+
+font-weight:600;
+
+text-align:center;
+
+margin-bottom:2rem;
+
+color:var(--textColor);
+
+}
+body[data-theme="dark"] .date_time{
+color:#fff;
+}
+
+.form form{
+
+display:flex;
+
+gap:1rem;
+
+justify-content:center;
+
+align-items:center;
+
+max-width:500px;
+
+margin:0 auto;
+
+}
+
+.todo_container{
+
+max-width:900px;
+
+margin:3rem auto;
+
+background:var(--backgroundSecondary);
+
+border-radius:12px;
+
+padding:4rem;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.1);
+
+}
+
+
+.search_btn{
+background:#2563eb;
+color:#fff;
+}
+
+.search_btn:hover{
+background:#1d4ed8;
+}
+
+/* ========================= */
+/* WISHLIST HEADING */
+/* ========================= */
+
+.section-shoppingPlanner  .section-common--heading{
+
+font-size:3.4rem;
+font-weight:700;
+
+margin-top:2rem;
+margin-bottom:4rem;
+
+text-align:center;
+
+position:relative;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+gap:2rem;
+
+color:var(--textColor);
+
+}
+
+/* left line */
+
+.section-shoppingPlanner .section-common--heading::before{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:var(--main-color);
+
+border-radius:4px;
+
+max-width:160px;
+
+}
+
+/* right line */
+
+.section-shoppingPlanner  .section-common--heading::after{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:var(--main-color);
+
+border-radius:4px;
+
+max-width:160px;
+
+}
+
+
+/* ========================= */
+/* WISHLIST MAIN CONTAINER */
+/* ========================= */
+
+.todo_container{
+
+max-width:900px;
+
+margin:0 auto;
+
+background:var(--backgroundSecondary);
+
+border-radius:10px;
+
+padding:3.5rem;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+}
+
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.form{
+
+margin-bottom:3rem;
+
+}
+
+form{
+
+display:flex;
+
+gap:1rem;
+
+justify-content:center;
+
+}
+
+.todo_input{
+
+flex:1;
+
+padding:1.2rem 1.6rem;
+
+font-size:1.6rem;
+
+border:1px solid var(--borderColor);
+
+border-radius:6px;
+
+outline:none;
+
+background:#fff;
+
+transition:all .2s ease;
+
+}
+
+.todo_input:focus{
+
+border-color:var(--main-color);
+
+box-shadow:0 0 0 3px rgba(83,91,242,.15);
+
+}
+
+
+/* ADD BUTTON */
+
+.todo_btn{
+
+padding:1.2rem 2.2rem;
+
+background:var(--main-color);
+
+color:#fff;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+font-size:1.5rem;
+
+font-weight:600;
+
+transition:all .2s ease;
+
+}
+
+.todo_btn:hover{
+
+background:#4048d8;
+
+}
+
+
+/* ========================= */
+/* LIST */
+/* ========================= */
+
+.todo_list{
+
+list-style:none;
+
+padding:0;
+
+margin:0;
+
+display:flex;
+
+flex-direction:column;
+
+gap:1.4rem;
+
+}
+
+
+/* ========================= */
+/* ITEM */
+/* ========================= */
+
+.todo_item{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:1.6rem 2rem;
+
+border:1px solid var(--borderColor);
+
+border-radius:8px;
+
+background:#ffffff;
+
+transition:all .2s ease;
+
+}
+
+.todo_item:hover{
+
+box-shadow:0 6px 16px rgba(0,0,0,0.08);
+
+}
+
+
+/* TEXT */
+
+.todo_item span{
+
+font-size:1.6rem;
+
+color:var(--textColor);
+
+flex:1;
+
+}
+
+
+/* completed */
+
+.checkList{
+
+text-decoration:line-through;
+
+color:#9ca3af;
+
+}
+
+.notCheckList{
+
+text-decoration:none;
+
+}
+
+
+/* ========================= */
+/* BUTTON GROUP */
+/* ========================= */
+
+.todo_item button{
+
+border:none;
+
+cursor:pointer;
+
+font-size:1.8rem;
+
+width:38px;
+
+height:38px;
+
+border-radius:6px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+transition:all .2s ease;
+
+margin-left:.6rem;
+
+}
+
+
+/* check */
+
+.check_btn{
+
+background:#22c55e;
+
+color:#fff;
+
+}
+
+.check_btn:hover{
+
+background:#16a34a;
+
+}
+
+
+/* edit */
+
+.edit_btn{
+
+background:var(--main-color);
+
+color:#fff;
+
+}
+
+.edit_btn:hover{
+
+background:#4048d8;
+
+}
+
+
+/* delete */
+
+.delete_btn{
+
+background:#ef4444;
+
+color:#fff;
+
+}
+
+.delete_btn:hover{
+
+background:#dc2626;
+
+}
+
+
+/* ========================= */
+/* CLEAR BUTTON */
+/* ========================= */
+
+.clear_btn{
+
+margin-top:3rem;
+
+padding:1rem 2rem;
+
+background:#ef4444;
+
+color:#fff;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+font-size:1.5rem;
+
+font-weight:600;
+
+transition:all .2s ease;
+
+}
+
+.clear_btn:hover{
+
+background:#dc2626;
+
+}
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+.todo_container{
+
+padding:2.2rem;
+
+}
+
+form{
+
+flex-direction:column;
+
+}
+
+.todo_btn{
+
+width:100%;
+
+}
+
+.todo_item{
+
+flex-wrap:wrap;
+
+gap:1rem;
+
+}
+
+}
+
+.date_time{
+
+font-size:2.2rem;
+
+font-weight:600;
+
+text-align:center;
+
+margin-bottom:2rem;
+
+color:var(--textColor);
+
+}
+body[data-theme="dark"] .date_time{
+color:#fff;
+}
+
+.form form{
+
+display:flex;
+
+gap:1rem;
+
+justify-content:center;
+
+align-items:center;
+
+max-width:500px;
+
+margin:0 auto;
+
+}
+
+.todo_container{
+
+max-width:900px;
+
+margin:3rem auto;
+
+background:var(--backgroundSecondary);
+
+border-radius:12px;
+
+padding:4rem;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.1);
+
+}
+.search_btn{
+background:#2563eb;
+color: #fff;
+}
+
+.search_btn:hover{
+background:#1d4ed8;
+}
+
+
+.date_time{
+font-size:2.2rem;
+font-weight:600;
+text-align:center;
+margin-bottom:2rem;
+color:var(--textColor);
+}
+
+body[data-theme="dark"] .date_time{
+color:#000;
+}

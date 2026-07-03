@@ -1,0 +1,165 @@
+/* =========================
+   CONTACT PAGE FIX (MERGED)
+   Only for Contact Page
+========================= */
+
+/* Heading alignment */
+.common_heading {
+  text-align: center;
+  color: #1f1f1f;
+}
+
+/* Google map spacing */
+iframe {
+  margin: 3rem 0 1rem;
+  border-radius: 1.2rem;
+}
+
+/* Center contact form inside container */
+.contact_body {
+  display: flex;
+  justify-content: center;
+}
+
+/* Contact form card */
+.contact_form {
+  width: 100%;
+  max-width: 55rem;
+  background-color: #ffffff;
+  padding: 4rem 3.5rem;
+  border-radius: 1.6rem;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.08);
+}
+
+/* Inputs alignment */
+.contact-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+}
+
+/* Inputs look (override global safely) */
+.contact-inputs input,
+.contact-inputs textarea {
+  width: 100%;
+  background-color: #f8f9fb;
+  border: 1px solid #e6e6e6;
+  color: #1f1f1f;
+  border-radius: 0.8rem;
+  transition: all 0.25s ease;
+}
+
+/* Focus state */
+.contact-inputs input:focus,
+.contact-inputs textarea:focus {
+  outline: none;
+  border-color: #6254f3;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(98, 84, 243, 0.15);
+}
+
+/* Submit button – store theme */
+.contact-inputs input[type="submit"] {
+  background-color: #6254f3;
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.contact-inputs input[type="submit"]:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .contact_form {
+    padding: 3rem 2.4rem;
+  }
+}
+
+
+/* ============================= */
+/* CONTACT HEADING */
+/* ============================= */
+
+.contact_heading{
+
+font-size:3.4rem;
+font-weight:700;
+
+margin-top:4rem;
+margin-bottom:4rem;
+
+text-align:center;
+
+position:relative;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+gap:2rem;
+
+color:var(--textColor);
+
+}
+
+
+/* left line */
+
+.contact_heading::before{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:var(--main-color);
+
+border-radius:4px;
+
+max-width:180px;
+
+}
+
+
+/* right line */
+
+.contact_heading::after{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:var(--main-color);
+
+border-radius:4px;
+
+max-width:180px;
+
+}
+
+/* CONTACT HEADING DARK MODE FIX */
+
+body[data-theme="dark"] .contact_heading{
+color:#ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+

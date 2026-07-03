@@ -1,0 +1,38 @@
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 2.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  transform: scale(1.2) rotate(15deg);
+}
+.theme-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--buttonColor);
+  transition: all 0.3s ease;
+}
+
+/* dark mode color */
+body[data-theme="dark"] .theme-btn {
+  color: #facc15;
+}
+
+/* hover animation */
+.theme-btn:hover {
+  transform: rotate(20deg) scale(1.1);
+}
+
+
+.theme-btn i {
+  transition: transform 0.4s ease;
+}
+
+.theme-btn:active i {
+  transform: rotate(180deg);
+}

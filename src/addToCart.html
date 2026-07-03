@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <title>Document</title>
+</head>
+
+<body>
+
+  <div id="global-loader"></div>
+
+  <header class="section-navbar">
+    <section class="top_txt">
+      <div class="head container">
+        <div class="head_txt">
+          <p>free shipping, 30-day return or refund guarantee.</p>
+        </div>
+        <div class="sing_in_up">
+          <a href="#">SIGN IN</a>
+          <a href="#">SIGN UP</a>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="navbar-brand">
+        <a href="index.html"><img src="/ALOKSecondStoreLogo.png" alt="Alok eCOMERCE LOGO" class="logo"
+            width="80%" height="auto"></a>
+      </div>
+
+      <div class="navbar">
+        <ul>
+          <li class="nav-item">
+            <a href="/" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="/#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="/products.html" class="nav-link">Product</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact.html" class="nav-link">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a href="/wishlist.html" class="nav-link ">Wishlist</a>
+          </li>
+          <li class="nav-item">
+            <a href="/ShoppingPlanner.html" class="nav-link ">Lists</a>
+          </li>
+          <li class="nav-item">
+            <div id="theme-toggle"></div>
+          </li>
+          <li class="nav-item">
+            <a href="/src/addToCart.html" class="nav-link add-to-cart-button"><i class="fa-solid fa-cart-shopping"
+                id="cartValue">0</i></a>
+          </li>
+        </ul>
+
+        <div class="mobile-navbar-btn">
+  <i class="fa-solid fa-bars mobile-nav-icon" id="menu-open"></i>
+  <i class="fa-solid fa-xmark mobile-nav-icon" id="menu-close"></i>
+</div>
+
+
+      </div>
+    </div>
+  </header>
+
+
+
+
+  <section class="addToCartElement">
+    <div class="container">
+      <section>
+        <div id="productCartContainer">
+
+        </div>
+      </section>
+
+      <section class="productCartTotalElem">
+        <div class="productCartTotalElement">
+          <p>selected Offer Summary</p>
+          <div class="productOrderTotal">
+            <div>
+              <p>Sub Total</p>
+              <p class="productSubTotal">0</p>
+            </div>
+            <div>
+              <p>Tax:</p>
+              <p class="productTax">₹50</p>
+            </div>
+            <hr>
+
+            <div>
+              <p>Final Total:</p>
+              <p class="productFinalTotal">0</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+
+
+  <!-- start Product Template section  -->
+  <template id="productCartTemplate">
+    <div class="cards" id="cardValue">
+      <article class="information card">
+        <div>
+          <span class="category"></span>
+        </div>
+        <div class="imageContainer">
+          <img class="productImage" src="" alt="">
+        </div>
+        <h2 class="productName"></h2>
+
+        <p class="productPrice"></p>
+        <!-- <div class="border" > -->
+        <div class="stockElement">
+          <button class="cartDecrement">-</button>
+          <p class="productQuantity" data-quantity="1">1</p>
+          <button class="cartIncrement">+</button>
+
+        </div>
+
+
+        <button class="add-to-cart-button remove-to-cart-button">
+          Remove
+        </button>
+        <!-- </div> -->
+      </article>
+    </div>
+  </template>
+  <!-- end product Template Section -->
+
+
+
+  <footer class="section-footer">
+    <div class="footer-container container">
+      <div class="content_1">
+        <img src="/ALOKStore.png" alt="Logo">
+        <p>welcome to Alok Store, your ultimate destination for cutting-edge gadgets!</p>
+        <img src="/cards.png" alt="cards logo">
+      </div>
+      <div class="content_2">
+        <h4>Shopping</h4>
+        <a href="#">Computer Store</a>
+        <a href="#">Laptop Store</a>
+        <a href="#">Accessories</a>
+        <a href="#">sales & Discount</a>
+      </div>
+      <div class="content_3">
+        <h4>Experience</h4>
+        <a href="#">Contact-Us</a>
+        <a href="#">Delivery</a>
+        <a href="#">Return and Exchange</a>
+        <a href="#">Payment Method</a>
+      </div>
+      <div class="content_4">
+        <h4>News Letter</h4>
+        <p>be the first to know about new <br> arrivals,sales & promos!</p>
+        <div class="f-mail">
+          <input type="email" placeholder="Enter Your Email"><i class="bx bx-envelope"></i>
+        </div>
+        <hr>
+      </div>
+    </div>
+    <div class="f-design">
+      <div class="f-design-txt">
+        <p>Get Connected With Alok Store</p>
+      </div>
+    </div>
+  </footer>
+  <!-- end footer section -->
+
+  <script type="module" src="showAddToCarts.js">
+
+  </script>
+
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/react/loading/loading-main.jsx"></script>
+
+  <script>
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("global-loader");
+
+      setTimeout(() => {
+        if (loader) {
+          loader.style.display = "none";
+        }
+      }, 900);
+    });
+  </script>
+
+
+
+</body>
+
+</html>

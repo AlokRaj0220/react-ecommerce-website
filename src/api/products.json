@@ -1,0 +1,173 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "category": "Computers",
+        "brand": "ExampleBrand",
+        "price": 999.99,
+        "stock": 50,
+        "description": "powerful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD, and a 14-inch FHD display.",
+        "image": "../images/lapi.png"
+    },
+    {
+        "id": 2,
+        "name": "smartphone",
+        "category": "Mobile",
+        "brand": "TechGadget",
+        "price": 499.99,
+        "stock": 100,
+        "description": "Feature-rich smartphone with a 6.2-inch screen, 12MP dual camera, 128GB storage, and a 4000mAh battery.",
+        "image": "../images/smartphone4.png"
+    },
+    {
+        "id": 3,
+        "name": "Wireless Headphones",
+        "category": "Audio",
+        "brand": "SoundBeats",
+        "price": 149.99,
+        "stock": 30,
+        "description": "High-Quality wireless headphones with over-ear design, 20 hours of battery life, and a sleek black color.",
+        "image": "../images/headphone3.png"
+    },
+    {
+        "id": 4,
+        "name": "Watch",
+        "category": "Wearables",
+        "brand": "FitTech",
+        "price": 199.99,
+        "stock": 20,
+        "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design, fitness tracking features, and a stylish silver color.",
+        "image": "../images/watch1.png"
+    },
+    {
+        "id": 5,
+        "name": "Speaker",
+        "category": "Audio",
+        "brand": "SoundBeats",
+        "price": 149.99,
+        "stock": 30,
+        "description": "High-quality wireless headphones with over-ear design, 20 hours of batttery life, and a sleek black color.",
+        "image": "../images/speaker2.png"
+    },
+    {
+        "id": 6,
+        "name": "Television",
+        "category": "video",
+        "brand": "Samsung",
+        "price": 199.99,
+        "stock": 20,
+        "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design,fitness tracking features, and a stylish silver color.",
+        "image": "../images/tv1.png"
+    },
+
+
+
+
+
+
+
+
+
+
+    
+{
+"id":7,
+"name":"Gaming Laptop",
+"category":"Computers",
+"brand":"Acer",
+"price":1299.99,
+"stock":35,
+"description":"High performance gaming laptop with RTX graphics, 16GB RAM and 512GB SSD.",
+"image":"/images/laptop2.png"
+},
+{
+"id":8,
+"name":"MacBook Pro",
+"category":"Computers",
+"brand":"Apple",
+"price":1999.99,
+"stock":20,
+"description":"Apple MacBook Pro with M2 chip, 16GB RAM and Retina display.",
+"image":"/images/macbook.png"
+},
+{
+"id":9,
+"name":"iPhone 14",
+"category":"Mobile",
+"brand":"Apple",
+"price":999.99,
+"stock":60,
+"description":"Apple iPhone with advanced camera system and OLED display.",
+"image":"/images/iphone.png"
+},
+{
+"id":10,
+"name":"Bluetooth Speaker",
+"category":"Audio",
+"brand":"JBL",
+"price":89.99,
+"stock":70,
+"description":"Portable bluetooth speaker with deep bass and long battery life.",
+"image":"/images/speaker3.png"
+},
+{
+"id":11,
+"name":"Noise Cancelling Headphones",
+"category":"Audio",
+"brand":"Sony",
+"price":299.99,
+"stock":45,
+"description":"Premium noise cancelling headphones with crystal clear audio.",
+"image":"/images/headphones2.png"
+},
+{
+"id":12,
+"name":"Smart Watch",
+"category":"Wearables",
+"brand":"Apple",
+"price":399.99,
+"stock":50,
+"description":"Smartwatch with heart rate monitor and fitness tracking.",
+"image":"/images/smartwatch2.png"
+},
+{
+"id":13,
+"name":"4K Smart TV",
+"category":"Video",
+"brand":"LG",
+"price":799.99,
+"stock":25,
+"description":"55 inch 4K smart television with HDR and streaming apps.",
+"image":"/images/tv2.png"
+},
+{
+"id":14,
+"name":"Mechanical Keyboard",
+"category":"Computers",
+"brand":"Logitech",
+"price":129.99,
+"stock":80,
+"description":"RGB mechanical keyboard with tactile switches.",
+"image":"/images/keyboard.png"
+},
+{
+"id":15,
+"name":"Wireless Mouse",
+"category":"Computers",
+"brand":"Logitech",
+"price":49.99,
+"stock":100,
+"description":"Ergonomic wireless mouse with high precision sensor.",
+"image":"/images/mouse.png"
+},
+{
+"id":16,
+"name":"DSLR Camera",
+"category":"Camera",
+"brand":"Canon",
+"price":1099.99,
+"stock":15,
+"description":"Professional DSLR camera with 24MP sensor and 4K recording.",
+"image":"/images/camera.png"
+}
+]
