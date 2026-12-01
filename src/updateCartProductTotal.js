@@ -4,19 +4,26 @@ export const updateCartProductTotal=()=>{
     let localCartProducts=getCartProductFromLS();
     let initialValue=0;
     let totalProductPrice=localCartProducts.reduce((accum,currelem)=>{
-        let productPrice=parseInt(currelem.price)||0;
+        let productPrice=parseFloat(currelem.price)||0;
         return accum+productPrice
     },initialValue);
 
-    console.log(totalProductPrice);
+    const formattedSubTotal=Number(totalProductPrice.toFixed(2));
+    const tax=formattedSubTotal>0?50:0;
+    const formattedFinalTotal=Number((formattedSubTotal+tax).toFixed(2));
 
-    let productSubTotal=document.querySelector(".productSubTotal")
-    
-    productSubTotal.innerText=totalProductPrice;
+    let productSubTotal=document.querySelector(".productSubTotal");
+    if (productSubTotal) {
+        productSubTotal.innerText=`₹${formattedSubTotal}`;
+    }
+
+    let productTax=document.querySelector(".productTax");
+    if (productTax) {
+        productTax.innerText=`₹${tax}`;
+    }
 
     let productFinalTotal=document.querySelector(".productFinalTotal");
-    // let tax=Number(productTax.innerText);
-    productFinalTotal.innerText =`₹${totalProductPrice + 50}`;
-
-
+    if (productFinalTotal) {
+        productFinalTotal.innerText=`₹${formattedFinalTotal}`;
+    }
 }

@@ -19,8 +19,6 @@ import { getCartProductFromLS } from './getProducts';
 import { updatedCartValue } from './updatedCartValue';
 import "./react/theme/theme-main.jsx";
 
-console.log(products);
-
 
 
 
@@ -52,17 +50,19 @@ const navbar = document.querySelector(".navbar");
 const openBtn = document.getElementById("menu-open");
 const closeBtn = document.getElementById("menu-close");
 
-openBtn.addEventListener("click", () => {
-  navbar.classList.add("active");
-  openBtn.style.display = "none";
-  closeBtn.style.display = "block";
-});
+if (openBtn && closeBtn && navbar) {
+  openBtn.addEventListener("click", () => {
+    navbar.classList.add("active");
+    openBtn.style.display = "none";
+    closeBtn.style.display = "block";
+  });
 
-closeBtn.addEventListener("click", () => {
-  navbar.classList.remove("active");
-  openBtn.style.display = "block";
-  closeBtn.style.display = "none";
-});
+  closeBtn.addEventListener("click", () => {
+    navbar.classList.remove("active");
+    openBtn.style.display = "block";
+    closeBtn.style.display = "none";
+  });
+}
 
 
 

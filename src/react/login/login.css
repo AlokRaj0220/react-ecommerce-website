@@ -1,0 +1,32 @@
+.login-page {
+  min-height: 55vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+#login-react {
+  background: var(--backgroundSecondary);
+  padding: 4rem 5rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+#login-react button {
+  padding: 1.2rem 2.8rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--main-color);
+  border: none;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+#login-react button:hover {
+  background-color: #4048d8;
+  transform: translateY(-2px);
+}

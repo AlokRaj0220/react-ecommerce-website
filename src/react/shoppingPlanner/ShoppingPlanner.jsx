@@ -8,39 +8,14 @@ const ShoppingPlanner = () => {
 
     const [inputValue, setInputValue] = useState({ id: "", content: "", checked: false });
     const [task, setTask] = useState(() => {
-        const rawTodos = localStorage.getItem("shoppingPlanner");
-        if (!rawTodos) {
+        try {
+            const rawTodos = localStorage.getItem("shoppingPlanner");
+            return rawTodos ? JSON.parse(rawTodos) : [];
+        } catch {
             return [];
         }
-        return JSON.parse(rawTodos)
-    })
-    // const [dateTime, setDateTime] = useState("");
+    });
     const [dateTime, setDateTime] = useState("");
-
-    // const currentTime=()=>{
-    //     return new Date().toLocaleString();
-
-    // };
-    // setInterval(()=>{
-    //     const dateAndTime=new Date().toLocaleString();
-    //     setDateTime(`${dateAndTime}`)
-    // },1000);
-
-    // //OR
-
-    useEffect(() => {
-        console.log("hey alok");
-
-        const interval = setInterval(() => {
-            const date = new Date().toLocaleDateString();
-            const time = new Date().toLocaleTimeString();
-
-            setDateTime(`${date} - ${time}`);
-        }, 1000);
-
-        return () => clearInterval(interval); // cleanup
-
-    }, []);
 
 
     const handleInputChange = (value) => {
@@ -152,7 +127,7 @@ const ShoppingPlanner = () => {
                         />
                     </div>
                     <button type="submit" className="todo_btn">
-                        Add Item
+                        {editId ? "Update Item" : "Add Item"}
                     </button>
                 </form>
             </section>

@@ -9,8 +9,11 @@ export default defineConfig({
         rollupOptions:{
             input:{
                 main: resolve(__dirname,"index.html"),//my main entry point(home page)
-                addToCart:resolve(__dirname,"./src/addToCart.html"),
+                products: resolve(__dirname,"products.html"),
                 contact:resolve(__dirname,"contact.html"),
+                login: resolve(__dirname,"login.html"),
+                shoppingPlanner: resolve(__dirname,"shoppingPlanner.html"),
+                addToCart:resolve(__dirname,"./src/addToCart.html"),
             },
         },
     },

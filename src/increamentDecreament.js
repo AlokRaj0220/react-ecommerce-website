@@ -69,7 +69,7 @@ export const increamentDecreament=(event,id,stock,price)=>{
         localStorage.setItem("cartProductLS",JSON.stringify(updatedCart));
 
         productQuantity.innerText=quantity;
-        productPrice.innerText=localStoragePrice;
+        productPrice.innerText=`₹${localStoragePrice}`;
 
         updateCartProductTotal()
 }

@@ -4,7 +4,7 @@
 import React from "react";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import {Contact} from "./contact.jsx";
+import {Contact} from "./Contact.jsx";
 
 const container = document.getElementById("contact-react");
 

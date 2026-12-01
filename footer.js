@@ -7,17 +7,17 @@ const footerHTML=`<footer class="section-footer">
                 </div>
                 <div class="content_2">
                   <h4>Shopping</h4>
-                  <a href="#">Computer Store</a>
-                  <a href="#">Laptop Store</a>
-                  <a href="#">Accessories</a>
-                  <a href="#">sales & Discount</a>
+                  <a href="/products.html">Computer Store</a>
+                  <a href="/products.html">Laptop Store</a>
+                  <a href="/products.html">Accessories</a>
+                  <a href="/products.html">Sales & Discount</a>
                 </div>
                 <div class="content_3">
                   <h4>Experience</h4>
-                  <a href="#">Contact-Us</a>
-                  <a href="#">Delivery</a>
-                  <a href="#">Return and Exchange</a>
-                  <a href="#">Payment Method</a>
+                  <a href="/contact.html">Contact Us</a>
+                  <a href="/index.html#about">Delivery</a>
+                  <a href="/index.html#about">Return and Exchange</a>
+                  <a href="/src/addToCart.html">Cart & Checkout</a>
                 </div>
                 <div class="content_4">
                   <h4>News Letter</h4>
@@ -36,4 +36,6 @@ const footerHTML=`<footer class="section-footer">
             </footer>`;
 
             const footerElem=document.querySelector(".section-footer");
-            footerElem.insertAdjacentHTML("afterbegin",footerHTML);
+            if (footerElem && !footerElem.querySelector(".footer-container")) {
+              footerElem.insertAdjacentHTML("afterbegin",footerHTML);
+            }

@@ -89,7 +89,7 @@ const Nav = () => {
 
             <div className="sing_in_up">
               <a href="/login.html">SIGN IN</a>
-              <a href="#">SIGN UP</a>
+              <a href="/login.html">SIGN UP</a>
             </div>
           </div>
         </section>
@@ -109,18 +109,18 @@ const Nav = () => {
           <div className={menuOpen ? "navbar active" : "navbar"}>
             <ul>
               <li><a href="/index.html" className="nav-link">Home</a></li>
-              <li><a href="/about.html" className="nav-link">About</a></li>
+              <li><a href="/index.html#about" className="nav-link">About</a></li>
               <li><a href="/products.html" className="nav-link active">Product</a></li>
               <li><a href="/contact.html" className="nav-link">Contact</a></li>
-              <li><a href="#" className="nav-link">Wishlist</a></li>
-              <li><a href="/ShoppingPlanner.html" className="nav-link">Lists</a></li>
+              <li><a href="/shoppingPlanner.html" className="nav-link">Wishlist</a></li>
+              <li><a href="/shoppingPlanner.html" className="nav-link">Lists</a></li>
 
               <li>
                 <div id="theme-toggle"></div>
               </li>
 
               <li>
-                <a href="/addToCart.html" className="nav-link add-to-cart-button">
+                <a href="/src/addToCart.html" className="nav-link add-to-cart-button">
                   <i className="fa-solid fa-cart-shopping" id="cartValue">0</i>
                 </a>
               </li>

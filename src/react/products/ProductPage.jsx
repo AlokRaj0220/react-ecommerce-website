@@ -30,10 +30,28 @@ export const ProductPage = () => {
     }, []);
 
     // CATEGORY FILTER
+    const categories = [
+        "All",
+        "Computers",
+        "Mobile",
+        "Audio",
+        "Wearables",
+        "Video",
+        "Camera",
+        "Furniture",
+        "Storage",
+        "Gaming",
+        "Smart Home",
+        "Networking",
+        "Transport",
+    ];
+
     const categoryFiltered =
         category === "All"
             ? products
-            : products.filter((item) => item.category === category);
+            : products.filter(
+                  (item) => item.category.toLowerCase() === category.toLowerCase()
+              );
 
     // SEARCH FILTER
     const searchedProducts = categoryFiltered.filter((item) => {
@@ -160,75 +178,18 @@ export const ProductPage = () => {
 
             <div className="category_filter">
 
-                <button
-                    className={category === "All" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("All");
-                        setCurrentPage(1);
-                    }}
-                >
-                    All
-                </button>
-
-                <button
-                    className={category === "Computers" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("Computers");
-                        setCurrentPage(1);
-                    }}
-                >
-                    Computers
-                </button>
-
-                <button
-                    className={category === "Mobile" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("Mobile");
-                        setCurrentPage(1);
-                    }}
-                >
-                    Mobile
-                </button>
-
-                <button
-                    className={category === "Audio" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("Audio");
-                        setCurrentPage(1);
-                    }}
-                >
-                    Audio
-                </button>
-
-                <button
-                    className={category === "Camera" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("Camera");
-                        setCurrentPage(1);
-                    }}
-                >
-                    Camera
-                </button>
-
-                <button
-                    className={category === "Gaming" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("Gaming");
-                        setCurrentPage(1);
-                    }}
-                >
-                    Gaming
-                </button>
-
-                <button
-                    className={category === "Smart Home" ? "active_category" : ""}
-                    onClick={() => {
-                        setCategory("Smart Home");
-                        setCurrentPage(1);
-                    }}
-                >
-                    Smart Home
-                </button>
+                {categories.map((cat) => (
+                    <button
+                        key={cat}
+                        className={category === cat ? "active_category" : ""}
+                        onClick={() => {
+                            setCategory(cat);
+                            setCurrentPage(1);
+                        }}
+                    >
+                        {cat}
+                    </button>
+                ))}
 
             </div>
 
@@ -237,6 +198,7 @@ export const ProductPage = () => {
             <div className="price_sort">
 
                 <select
+                    value={sort}
                     onChange={(e) => {
                         setSort(e.target.value);
                         setCurrentPage(1);
@@ -282,6 +244,7 @@ export const ProductPage = () => {
                         <ProductCard
                             key={curProduct.id}
                             productData={curProduct}
+                            searchQuery={search}
                         />
                     ))
 

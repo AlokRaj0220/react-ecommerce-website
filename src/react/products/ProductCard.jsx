@@ -2,7 +2,23 @@ import React from "react";
 import { useState } from "react";
 import { addToCart } from "../../addToCart";
 
-const ProductCard = ({ productData }) => {
+const escapeRegExp = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+const highlightMatch = (text, query) => {
+    const trimmed = query.trim();
+    if (!trimmed) return text;
+    const regex = new RegExp(`(${escapeRegExp(trimmed)})`, "gi");
+    const parts = text.split(regex);
+    return parts.map((part, idx) =>
+        part.toLowerCase() === trimmed.toLowerCase() ? (
+            <mark key={idx}>{part}</mark>
+        ) : (
+            part
+        )
+    );
+};
+
+const ProductCard = ({ productData, searchQuery = "" }) => {
 
     const { id, brand, category, description, image, name, price, stock, rating } = productData;
 
@@ -42,17 +58,9 @@ const ProductCard = ({ productData }) => {
 
                 <h2 className="productBrand">{brand} :-</h2>
 
-                {/* <h2 className="productName">{name}</h2> */}
-
-                <h2
-                    className="productName"
-                    dangerouslySetInnerHTML={{
-                        __html: name.replace(
-                            new RegExp(`(${window.location.search.split("search=")[1] || ""})`, "gi"),
-                            "<mark>$1</mark>"
-                        )
-                    }}
-                ></h2>
+                <h2 className="productName">
+                    {highlightMatch(name, searchQuery)}
+                </h2>
 
 
                 <div className="productRating">

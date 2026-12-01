@@ -1,4 +1,4 @@
-import products from "./api/products.json";
+import products from "./api/product2.json";
 import { fetchQuantityFromCartLS } from "./fetchQuantityFromCartLS";
 import { getCartProductFromLS } from "./getProducts";
 import { increamentDecreament } from "./increamentDecreament";
