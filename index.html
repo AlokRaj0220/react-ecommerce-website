@@ -79,7 +79,7 @@
             <a href="/contact.html" class="nav-link">Contact</a>
           </li>
           <li class="nav-item">
-            <a href="/shoppingPlanner.html" class="nav-link ">Wishlist</a>
+            <a href="/wishlist.html" class="nav-link ">Wishlist <span id="wishlistCount" class="wishlist-nav-count"></span></a>
           </li>
           <li class="nav-item">
             <a href="/shoppingPlanner.html" class="nav-link ">Lists</a>
@@ -242,7 +242,12 @@
            <template id="productTemplate">
             <div class="cards" id="cardValue">
               <article class="information [card]">
-                <span class="category"></span>
+                <div class="card-top-row">
+                  <span class="category"></span>
+                  <button type="button" class="wishlist-toggle-btn" aria-label="Add to wishlist" aria-pressed="false" title="Save to wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
                 <div class="imageContainer">
                   <img class="productImage" src="" alt="">
                 </div>

@@ -1,6 +1,6 @@
-import React from "react";
-import { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { addToCart } from "../../addToCart";
+import { isInWishlist, toggleWishlistItem } from "../../wishlistStorage";
 
 const escapeRegExp = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
@@ -23,6 +23,22 @@ const ProductCard = ({ productData, searchQuery = "" }) => {
     const { id, brand, category, description, image, name, price, stock, rating } = productData;
 
     const [quantity, setQuantity] = useState(1);
+    const [wishlisted, setWishlisted] = useState(() => isInWishlist(id));
+
+    useEffect(() => {
+        const handleSync = () => setWishlisted(isInWishlist(id));
+        window.addEventListener("wishlistUpdated", handleSync);
+        window.addEventListener("storage", handleSync);
+        return () => {
+            window.removeEventListener("wishlistUpdated", handleSync);
+            window.removeEventListener("storage", handleSync);
+        };
+    }, [id]);
+
+    const handleToggleWishlist = () => {
+        const nextState = toggleWishlistItem(id, name);
+        setWishlisted(nextState);
+    };
 
     const increase = () => {
         if (quantity < stock) {
@@ -50,7 +66,19 @@ const ProductCard = ({ productData, searchQuery = "" }) => {
 
             <article className="information card">
 
-                <span className="category">{category}</span>
+                <div className="card-top-row">
+                    <span className="category">{category}</span>
+                    <button
+                        type="button"
+                        className={`wishlist-toggle-btn ${wishlisted ? "wishlisted" : ""}`}
+                        onClick={handleToggleWishlist}
+                        aria-pressed={wishlisted}
+                        aria-label={wishlisted ? `Remove ${name} from wishlist` : `Add ${name} to wishlist`}
+                        title={wishlisted ? "Remove from wishlist" : "Save to wishlist"}
+                    >
+                        <i className={wishlisted ? "fa-solid fa-heart" : "fa-regular fa-heart"}></i>
+                    </button>
+                </div>
 
                 <div className="imageContainer">
                     <img className="productImage" src={image} alt={name} />

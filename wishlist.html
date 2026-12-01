@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="/ALOK.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist - Alok Store</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+  <div id="global-loader"></div>
+
+  <header class="section-navbar">
+    <section class="top_txt">
+      <div class="head container">
+        <div class="head_txt">
+          <p>free shipping, 30-day return or refund guarantee.</p>
+        </div>
+        <div class="sing_in_up">
+          <a href="/login.html">SIGN IN</a>
+          <a href="/login.html">SIGN UP</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="navbar-brand">
+        <a href="/index.html">
+          <img src="/ALOKSecondStoreLogo.png" alt="Alok eCommerce Logo" class="logo" width="80%">
+        </a>
+      </div>
+
+      <div class="navbar">
+        <ul>
+          <li class="nav-item">
+            <a href="/index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="/#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="/products.html" class="nav-link">Product</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact.html" class="nav-link">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a href="/wishlist.html" class="nav-link active">Wishlist <span id="wishlistCount" class="wishlist-nav-count"></span></a>
+          </li>
+          <li class="nav-item">
+            <a href="/shoppingPlanner.html" class="nav-link">Lists</a>
+          </li>
+          <li class="nav-item">
+            <div id="theme-toggle"></div>
+          </li>
+          <li class="nav-item">
+            <a href="/src/addToCart.html" class="nav-link add-to-cart-button">
+              <i class="fa-solid fa-cart-shopping" id="cartValue">0</i>
+            </a>
+          </li>
+        </ul>
+
+        <div class="mobile-navbar-btn">
+          <i class="fa-solid fa-bars mobile-nav-icon" id="menu-open"></i>
+          <i class="fa-solid fa-xmark mobile-nav-icon" id="menu-close"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-products container">
+    <div id="react-wishlist"></div>
+  </section>
+
+  <footer class="section-footer">
+    <script type="module" src="/footer.js"></script>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/react/loading/loading-main.jsx"></script>
+  <script type="module" src="/src/react/wishlist/wishlist-main.jsx"></script>
+
+  <script>
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("global-loader");
+      setTimeout(() => {
+        if (loader) {
+          loader.style.display = "none";
+        }
+      }, 400);
+    });
+  </script>
+
+</body>
+</html>

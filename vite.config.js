@@ -13,6 +13,7 @@ export default defineConfig({
                 contact:resolve(__dirname,"contact.html"),
                 login: resolve(__dirname,"login.html"),
                 shoppingPlanner: resolve(__dirname,"shoppingPlanner.html"),
+                wishlist: resolve(__dirname,"wishlist.html"),
                 addToCart:resolve(__dirname,"./src/addToCart.html"),
             },
         },

@@ -112,7 +112,7 @@ const Nav = () => {
               <li><a href="/index.html#about" className="nav-link">About</a></li>
               <li><a href="/products.html" className="nav-link active">Product</a></li>
               <li><a href="/contact.html" className="nav-link">Contact</a></li>
-              <li><a href="/shoppingPlanner.html" className="nav-link">Wishlist</a></li>
+              <li><a href="/wishlist.html" className="nav-link">Wishlist <span id="wishlistCount" className="wishlist-nav-count"></span></a></li>
               <li><a href="/shoppingPlanner.html" className="nav-link">Lists</a></li>
 
               <li>

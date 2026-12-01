@@ -2,6 +2,7 @@
 
 import { addToCart } from "./addToCart";
 import { homeQuantityToggle } from "./homeQuantityToggle";
+import { isInWishlist, toggleWishlistItem } from "./wishlistStorage";
 
 // ImportNode(): This is a method of the document object. It is used to import a node from another document or from a <template> element.
 
@@ -57,6 +58,29 @@ export const showProductContainer=(products)=>{
         productClone.querySelector(".add-to-cart-button").addEventListener("click", (event)=>{
             addToCart(event,id,stock,name);
         });
+
+        const wishlistBtn = productClone.querySelector(".wishlist-toggle-btn");
+        if (wishlistBtn) {
+            const syncWishlistBtn = (saved) => {
+                wishlistBtn.classList.toggle("wishlisted", saved);
+                wishlistBtn.setAttribute("aria-pressed", String(saved));
+                wishlistBtn.setAttribute(
+                    "aria-label",
+                    saved ? `Remove ${name} from wishlist` : `Add ${name} to wishlist`
+                );
+                wishlistBtn.title = saved ? "Remove from wishlist" : "Save to wishlist";
+                const icon = wishlistBtn.querySelector("i");
+                if (icon) {
+                    icon.className = saved ? "fa-solid fa-heart" : "fa-regular fa-heart";
+                }
+            };
+
+            syncWishlistBtn(isInWishlist(id));
+            wishlistBtn.addEventListener("click", () => {
+                const saved = toggleWishlistItem(id, name);
+                syncWishlistBtn(saved);
+            });
+        }
 
         productContainer.append(productClone);
     });

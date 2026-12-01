@@ -17,6 +17,7 @@ import products from './api/products.json'; // ✅ Must be RELATIVE path
 import { showProductContainer } from './homeProductCards';
 import { getCartProductFromLS } from './getProducts';
 import { updatedCartValue } from './updatedCartValue';
+import { updateWishlistBadge } from './wishlistStorage';
 import "./react/theme/theme-main.jsx";
 
 
@@ -42,6 +43,7 @@ if (loader) {
 // ✅ Page refresh hone ke turant baad localStorage se cart fetch karo
 const productsInCart = getCartProductFromLS();
 updatedCartValue(productsInCart); // ✅ yahi line cart count update karegi
+updateWishlistBadge();
 
 
 
